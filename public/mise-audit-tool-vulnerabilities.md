@@ -1,17 +1,19 @@
 ---
-title: 'mise audit で Node.js や CLI の脆弱性を調べ、該当だけ範囲内で上げる（upgrade --vulnerable）'
+title: mise audit で Node.js や CLI の脆弱性を調べ、該当だけ範囲内で上げる（upgrade --vulnerable）
 tags:
   - mise
   - 脆弱性
   - Node.js
-  - OSV
-  - セキュリティ
+  - OSv
+  - Security
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-11-30T21:55:25+09:00'
+id: 6dcb0b8b0ea7c3554d27
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 `mise audit` は、mise.toml にあるツールの版を OSV.dev の脆弱性データベースと照合し、該当する勧告を一覧にします。`mise upgrade --vulnerable` は、該当したツールだけを mise.toml に書いた範囲の中で上げます。audit → upgrade → もう一度 audit の3つで、検出が消えるまで確かめられます。

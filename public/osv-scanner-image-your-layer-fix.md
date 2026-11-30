@@ -7,7 +7,7 @@ tags:
   - AlmaLinux
   - rpm
 private: true
-updated_at: '2026-11-28T18:10:30+09:00'
+updated_at: '2026-11-30T21:55:24+09:00'
 id: 95279e5271f3a1ba1888
 organization_url_name: null
 slide: false
