@@ -6,8 +6,8 @@ tags:
   - Node.js
   - OSv
   - Security
-private: true
-updated_at: '2026-11-30T21:55:25+09:00'
+private: false
+updated_at: '2026-11-30T22:03:24+09:00'
 id: 6dcb0b8b0ea7c3554d27
 organization_url_name: null
 slide: false
